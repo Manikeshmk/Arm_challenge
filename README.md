@@ -1,3 +1,7 @@
+![Repo visits](https://hits.sh/github.com/Manikeshmk/Arm_challenge.svg?label=repo%20visits)
+![GitHub stars](https://img.shields.io/github/stars/Manikeshmk/Arm_challenge?style=logo&logo=github&label=⭐%20Stars) 
+![GitHub forks](https://img.shields.io/github/forks/Manikeshmk/Arm_challenge?style=social)
+
 # Arm-Based Real-Time Speech-to-Speech Translation Pipeline
 
 This repository contains an on-device, fully local speech-to-speech translation system optimized for Arm-based CPUs. Specifically, it enables a user to record spoken audio on their device, translate it using a compressed LLM and optimized CPU inference kernels, and synthesize it as fluently spoken output—all without any cloud dependency.
